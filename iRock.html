@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>iRock - The Virtual Pet Rock</title>
+</head>
+<body onload="alert('Hello, I am your pet rock');">
+    <div style="margin-top: 100px; text-align:center">
+        <img id = "rockimg" src="https://ih1.redbubble.net/image.353208475.5401/bg,f8f8f8-flat,750x,075,f-pad,750x1000,f8f8f8.u6.jpg" alt="iRock" style="cursor:pointer" onclick="touchRock();"/>
+    </div>
+
+    <script type="text/javascript">
+        function touchRock(){
+            var userName = prompt("Please tell me your name : ");
+            if(userName){
+                alert("It is nice to meet you, " + userName + "!");
+                document.getElementById("rockimg").src = "https://thumbs.dreamstime.com/b/flirty-japanese-cartoon-rock-digital-illustration-116946145.jpg?w=768";
+            }
+        }
+    </script>
+</body>
+</html>
